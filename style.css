@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eef2f7;
+    font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+    color: #111827;
+}
+
+/* 画面では見やすく拡大 */
+.preview {
+    transform: scale(2.2);
+    transform-origin: center;
+}
+
+.card {
+    width: 91mm;
+    height: 55mm;
+    background: #ffffff;
+    border: 0.35mm solid #111827;
+    border-radius: 0;
+    box-shadow: 8px 8px 0 rgba(15, 23, 42, 0.08);
+    display: flex;
+    overflow: hidden;
+}
+
+.accent {
+    width: 8mm;
+    background: linear-gradient(180deg, #1e3a8a, #3b82f6);
+}
+
+.content {
+  transform: scale(0.8);
+  transform-origin: top left;
+    padding: 4mm;
+}
+
+.position {
+  letter-spacing: 0.18em; /* 少し広げる */
+  font-weight: 600;
+}
+
+.name {
+  font-size: 7.2mm;
+  letter-spacing: 0.06em;
+}
+
+.description {
+    margin: 0;
+    font-size: 2.7mm;
+    line-height: 1.7;
+    color: #334155;
+}
+
+.description+.description {
+    margin-top: 0.5mm;
+}
+
+.skills p+p {
+    margin-top: 1mm;
+}
+
+.skills p {
+    font-size: 2.6mm;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.contact p {
+  display: flex;
+  align-items: center;
+  gap: 1mm;
+}
+
+@page {
+    size: 91mm 55mm;
+    margin: 0;
+}
+
+@media print {
+    body {
+        background: #ffffff;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    .preview {
+        transform: none;
+    }
+
+    .card {
+        box-shadow: none;
+        margin: 0;
+    }
+
+}

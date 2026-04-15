@@ -47,8 +47,8 @@ body {
 }
 
 .name {
-  font-size: 7.2mm;
-  letter-spacing: 0.06em;
+  font-size: 6.0mm;
+  line-height: 1.3;
 }
 
 .description {
